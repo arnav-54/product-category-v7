@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MySocially — Product Category (Prototype v7 · Premium impact commerce)</title>
+  <meta name="description" content="Premium, impact-first product-category experience for MySocially — Crowd Deals + Social Impact Commerce." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ============ TOP BAR ============ -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 14 14" fill="none">
+            <circle cx="7" cy="4.8" r="2.3" fill="white" />
+            <path d="M2.5 12c0-2.485 2.015-4.5 4.5-4.5s4.5 2.015 4.5 4.5" stroke="white" stroke-width="1.4" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand__name">MySocially</span>
+        <span class="brand__divider" aria-hidden="true"></span>
+        <span class="brand__tag">Product Category — Prototype v7</span>
+      </div>
+      <nav class="topbar__nav" aria-label="Primary">
+        <a href="#" class="topbar__link">Home</a>
+        <a href="#" class="topbar__link">How it works</a>
+        <a href="#" class="topbar__link">Social Impact</a>
+        <a href="#" class="btn btn--ghost">Sign in</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" aria-labelledby="cat-title">
+      <div class="container">
+
+        <!-- ===== Category header — left-aligned (production-style) ===== -->
+        <div class="head">
+          <div class="head__row">
+            <div class="head__title-block">
+              <p class="eyebrow">Automotive</p>
+              <h2 class="head__title" id="cat-title">Electric Scooters</h2>
+              <p class="head__subtitle">Every purchase funds verified social impact.</p>
+            </div>
+            <a href="#" class="viewall">View all <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="tabsrow" role="tablist" aria-label="Product filters">
+            <div class="tabs">
+              <button class="tab is-active" role="tab" aria-selected="true" tabindex="0">New Arrivals</button>
+              <button class="tab" role="tab" aria-selected="false" tabindex="-1">Bestsellers</button>
+              <button class="tab" role="tab" aria-selected="false" tabindex="-1">Featured</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== Rail — overlay arrows + next-card peek ===== -->
+        <div class="rail">
+          <div class="rail__viewport">
+            <button class="rail__arrow rail__arrow--prev" type="button" aria-label="Previous products" data-dir="-1">
+              <svg viewBox="0 0 12 48" fill="none" aria-hidden="true"><path d="M9 5 3 24 9 43" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="rail__arrow rail__arrow--next" type="button" aria-label="Next products" data-dir="1">
+              <svg viewBox="0 0 12 48" fill="none" aria-hidden="true"><path d="M3 5 9 24 3 43" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="rail__track" role="list" id="track">
+
+              <!-- CARD 1 -->
+              <article class="card" role="listitem">
+                <div class="card__media">
+                  <img src="https://images.unsplash.com/photo-1503434396599-58ba8a18d932?w=720&h=760&fit=crop&crop=center&auto=format&q=80" alt="Okinawa Ridge100 electric scooter" loading="lazy" />
+                  <span class="badge"><span class="badge__dot badge__dot--deal"></span>Crowd deal · 4d left</span>
+                  <div class="menu menu--media" data-menu>
+                    <button class="menu__btn" aria-label="More actions" aria-haspopup="true" aria-expanded="false" data-stop>
+                      <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><circle cx="8" cy="3.25" r="1.75"/><circle cx="8" cy="8" r="1.75"/><circle cx="8" cy="12.75" r="1.75"/></svg>
+                    </button>
+                    <div class="menu__list" role="menu">
+                      <button class="menu__item" role="menuitem" data-stop><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M8 13.5S2 10 2 5.75A3.25 3.25 0 018 3.5a3.25 3.25 0 016 2.25C14 10 8 13.5 8 13.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>Add to Wishlist</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="card__body">
+                  <div class="card__topline">
+                    <span class="card__brand">Okinawa</span>
+                    <a href="#" class="impact-link" title="See how this brand's purchases fund verified social impact" aria-label="Brand impact — see where this brand's purchases fund social good" data-stop>
+                      <svg class="impact-link__heart" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 13.5S2 10 2 5.75A3.25 3.25 0 018 3.5a3.25 3.25 0 016 2.25C14 10 8 13.5 8 13.5z"/></svg>
+                      <span class="impact-link__text">Brand impact</span>
+                    </a>
+                  </div>
+                  <h3 class="card__name"><a href="#" class="card__link">Okinawa Ridge100 — Smart Series</a></h3>
+                  <div class="card__pricerow">
+                    <span class="price__now">₹1,15,311</span>
+                    <span class="price__mrp">₹1,31,231</span>
+                    <span class="off">12% off</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- CARD 2 -->
+              <article class="card" role="listitem">
+                <div class="card__media">
+                  <img src="https://images.unsplash.com/photo-1709877808983-b7597adb06bf?w=720&h=760&fit=crop&crop=center&auto=format&q=80" alt="Okinawa iPraise+ electric scooter" loading="lazy" />
+                  <div class="menu menu--media" data-menu>
+                    <button class="menu__btn" aria-label="More actions" aria-haspopup="true" aria-expanded="false" data-stop>
+                      <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><circle cx="8" cy="3.25" r="1.75"/><circle cx="8" cy="8" r="1.75"/><circle cx="8" cy="12.75" r="1.75"/></svg>
+                    </button>
+                    <div class="menu__list" role="menu">
+                      <button class="menu__item" role="menuitem" data-stop><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M8 13.5S2 10 2 5.75A3.25 3.25 0 018 3.5a3.25 3.25 0 016 2.25C14 10 8 13.5 8 13.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>Add to Wishlist</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="card__body">
+                  <div class="card__topline">
+                    <span class="card__brand">Okinawa</span>
+                    <a href="#" class="impact-link" title="See how this brand's purchases fund verified social impact" aria-label="Brand impact — see where this brand's purchases fund social good" data-stop>
+                      <svg class="impact-link__heart" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 13.5S2 10 2 5.75A3.25 3.25 0 018 3.5a3.25 3.25 0 016 2.25C14 10 8 13.5 8 13.5z"/></svg>
+                      <span class="impact-link__text">Brand impact</span>
+                    </a>
+                  </div>
+                  <h3 class="card__name"><a href="#" class="card__link">Okinawa iPraise+ — Intelligent</a></h3>
+                  <div class="card__pricerow">
+                    <span class="price__now">₹1,22,925</span>
+                    <span class="price__mrp">₹1,34,965</span>
+                    <span class="off">9% off</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- CARD 3 -->
+              <article class="card" role="listitem">
+                <div class="card__media">
+                  <img src="https://images.unsplash.com/photo-1768907489904-1d72e205d37b?w=720&h=760&fit=crop&crop=center&auto=format&q=80" alt="Okinawa Okhi-90 long range electric scooter" loading="lazy" />
+                  <div class="menu menu--media" data-menu>
+                    <button class="menu__btn" aria-label="More actions" aria-haspopup="true" aria-expanded="false" data-stop>
+                      <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><circle cx="8" cy="3.25" r="1.75"/><circle cx="8" cy="8" r="1.75"/><circle cx="8" cy="12.75" r="1.75"/></svg>
+                    </button>
+                    <div class="menu__list" role="menu">
+                      <button class="menu__item" role="menuitem" data-stop><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M8 13.5S2 10 2 5.75A3.25 3.25 0 018 3.5a3.25 3.25 0 016 2.25C14 10 8 13.5 8 13.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>Add to Wishlist</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="card__body">
+                  <div class="card__topline">
+                    <span class="card__brand">Okinawa</span>
+                    <a href="#" class="impact-link" title="See how this brand's purchases fund verified social impact" aria-label="Brand impact — see where this brand's purchases fund social good" data-stop>
+                      <svg class="impact-link__heart" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 13.5S2 10 2 5.75A3.25 3.25 0 018 3.5a3.25 3.25 0 016 2.25C14 10 8 13.5 8 13.5z"/></svg>
+                      <span class="impact-link__text">Brand impact</span>
+                    </a>
+                  </div>
+                  <h3 class="card__name"><a href="#" class="card__link">Okinawa Okhi-90 — Long Range</a></h3>
+                  <div class="card__pricerow">
+                    <span class="price__now">₹99,500</span>
+                    <span class="price__mrp">₹1,12,000</span>
+                    <span class="off">11% off</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- CARD 4 -->
+              <article class="card" role="listitem">
+                <div class="card__media">
+                  <img src="https://images.unsplash.com/photo-1641854891934-588d5d2bb684?w=720&h=760&fit=crop&crop=center&auto=format&q=80" alt="Okinawa Lite-S city edition scooter" loading="lazy" />
+                  <div class="menu menu--media" data-menu>
+                    <button class="menu__btn" aria-label="More actions" aria-haspopup="true" aria-expanded="false" data-stop>
+                      <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><circle cx="8" cy="3.25" r="1.75"/><circle cx="8" cy="8" r="1.75"/><circle cx="8" cy="12.75" r="1.75"/></svg>
+                    </button>
+                    <div class="menu__list" role="menu">
+                      <button class="menu__item" role="menuitem" data-stop><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M8 13.5S2 10 2 5.75A3.25 3.25 0 018 3.5a3.25 3.25 0 016 2.25C14 10 8 13.5 8 13.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>Add to Wishlist</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="card__body">
+                  <div class="card__topline">
+                    <span class="card__brand">Okinawa</span>
+                    <a href="#" class="impact-link" title="See how this brand's purchases fund verified social impact" aria-label="Brand impact — see where this brand's purchases fund social good" data-stop>
+                      <svg class="impact-link__heart" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 13.5S2 10 2 5.75A3.25 3.25 0 018 3.5a3.25 3.25 0 016 2.25C14 10 8 13.5 8 13.5z"/></svg>
+                      <span class="impact-link__text">Brand impact</span>
+                    </a>
+                  </div>
+                  <h3 class="card__name"><a href="#" class="card__link">Okinawa Lite-S — City Edition</a></h3>
+                  <div class="card__pricerow">
+                    <span class="price__now">₹74,990</span>
+                    <span class="price__mrp">₹84,990</span>
+                    <span class="off">12% off</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- CARD 5 -->
+              <article class="card" role="listitem">
+                <div class="card__media">
+                  <img src="https://images.unsplash.com/photo-1654347633440-9b08fb21608f?w=720&h=760&fit=crop&crop=center&auto=format&q=80" alt="Okinawa R30 eco series electric scooter" loading="lazy" />
+                  <span class="badge"><span class="badge__dot badge__dot--deal"></span>Crowd deal · 8h left</span>
+                  <div class="menu menu--media" data-menu>
+                    <button class="menu__btn" aria-label="More actions" aria-haspopup="true" aria-expanded="false" data-stop>
+                      <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><circle cx="8" cy="3.25" r="1.75"/><circle cx="8" cy="8" r="1.75"/><circle cx="8" cy="12.75" r="1.75"/></svg>
+                    </button>
+                    <div class="menu__list" role="menu">
+                      <button class="menu__item" role="menuitem" data-stop><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M8 13.5S2 10 2 5.75A3.25 3.25 0 018 3.5a3.25 3.25 0 016 2.25C14 10 8 13.5 8 13.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>Add to Wishlist</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="card__body">
+                  <div class="card__topline">
+                    <span class="card__brand">Okinawa</span>
+                    <a href="#" class="impact-link" title="See how this brand's purchases fund verified social impact" aria-label="Brand impact — see where this brand's purchases fund social good" data-stop>
+                      <svg class="impact-link__heart" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 13.5S2 10 2 5.75A3.25 3.25 0 018 3.5a3.25 3.25 0 016 2.25C14 10 8 13.5 8 13.5z"/></svg>
+                      <span class="impact-link__text">Brand impact</span>
+                    </a>
+                  </div>
+                  <h3 class="card__name"><a href="#" class="card__link">Okinawa R30 — Eco Series</a></h3>
+                  <div class="card__pricerow">
+                    <span class="price__now">₹61,998</span>
+                    <span class="price__mrp">₹72,068</span>
+                    <span class="off">14% off</span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- CARD 6 -->
+              <article class="card" role="listitem">
+                <div class="card__media">
+                  <img src="https://images.unsplash.com/photo-1619195622466-7badd4e150c1?w=720&h=760&fit=crop&crop=center&auto=format&q=80" alt="Okinawa PraisePro urban electric scooter" loading="lazy" />
+                  <div class="menu menu--media" data-menu>
+                    <button class="menu__btn" aria-label="More actions" aria-haspopup="true" aria-expanded="false" data-stop>
+                      <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><circle cx="8" cy="3.25" r="1.75"/><circle cx="8" cy="8" r="1.75"/><circle cx="8" cy="12.75" r="1.75"/></svg>
+                    </button>
+                    <div class="menu__list" role="menu">
+                      <button class="menu__item" role="menuitem" data-stop><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M8 13.5S2 10 2 5.75A3.25 3.25 0 018 3.5a3.25 3.25 0 016 2.25C14 10 8 13.5 8 13.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>Add to Wishlist</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="card__body">
+                  <div class="card__topline">
+                    <span class="card__brand">Okinawa</span>
+                    <a href="#" class="impact-link" title="See how this brand's purchases fund verified social impact" aria-label="Brand impact — see where this brand's purchases fund social good" data-stop>
+                      <svg class="impact-link__heart" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 13.5S2 10 2 5.75A3.25 3.25 0 018 3.5a3.25 3.25 0 016 2.25C14 10 8 13.5 8 13.5z"/></svg>
+                      <span class="impact-link__text">Brand impact</span>
+                    </a>
+                  </div>
+                  <h3 class="card__name"><a href="#" class="card__link">Okinawa PraisePro — Urban</a></h3>
+                  <div class="card__pricerow">
+                    <span class="price__now">₹88,400</span>
+                    <span class="price__mrp">₹96,000</span>
+                    <span class="off">8% off</span>
+                  </div>
+                </div>
+              </article>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="container"><p>Prototype v7 · premium impact-commerce pass · standalone preview · not connected to production</p></div>
+  </footer>
+
+  <script>
+    // Tabs — animated underline, roving tabindex + arrow keys
+    const tabs = Array.from(document.querySelectorAll('.tab'));
+    function selectTab(t){ tabs.forEach(x=>{const a=x===t;x.classList.toggle('is-active',a);x.setAttribute('aria-selected',a?'true':'false');x.tabIndex=a?0:-1;}); }
+    tabs.forEach((tab,i)=>{
+      tab.addEventListener('click',()=>selectTab(tab));
+      tab.addEventListener('keydown',(e)=>{ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const d=e.key==='ArrowRight'?1:-1;const n=tabs[(i+d+tabs.length)%tabs.length];n.focus();selectTab(n);} });
+    });
+
+    // Carousel — overlay arrows, peek, show on hover
+    document.querySelectorAll('.rail').forEach(rail=>{
+      const track=rail.querySelector('.rail__track');
+      const prev=rail.querySelector('.rail__arrow--prev');
+      const next=rail.querySelector('.rail__arrow--next');
+      if(!track) return;
+      const step=()=>Math.max(280, Math.round(track.clientWidth / 4));
+      const update=()=>{
+        const atStart=track.scrollLeft<8;
+        const atEnd=track.scrollLeft+track.clientWidth>=track.scrollWidth-8;
+        rail.classList.toggle('is-at-start', atStart);
+        rail.classList.toggle('is-at-end', atEnd);
+        if(prev) prev.disabled=atStart;
+        if(next) next.disabled=atEnd;
+      };
+      prev&&prev.addEventListener('click',()=>track.scrollBy({left:-step(),behavior:'smooth'}));
+      next&&next.addEventListener('click',()=>track.scrollBy({left:step(),behavior:'smooth'}));
+      track.addEventListener('scroll',update,{passive:true});
+      window.addEventListener('resize',update);
+      update();
+    });
+
+    // Three-dot menus — open/close, one at a time, outside-click + Esc
+    const menus = Array.from(document.querySelectorAll('[data-menu]'));
+    function closeAllMenus(except){ menus.forEach(m=>{ if(m!==except){ m.classList.remove('is-open'); m.querySelector('.menu__btn').setAttribute('aria-expanded','false'); } }); }
+    menus.forEach(m=>{
+      const btn=m.querySelector('.menu__btn');
+      btn.addEventListener('click',(e)=>{ e.preventDefault(); e.stopPropagation(); const open=m.classList.toggle('is-open'); btn.setAttribute('aria-expanded',open?'true':'false'); closeAllMenus(m); });
+    });
+    document.addEventListener('click',()=>closeAllMenus(null));
+    document.addEventListener('keydown',(e)=>{ if(e.key==='Escape') closeAllMenus(null); });
+
+    // Keep interactive controls from triggering the card's stretched link
+    document.querySelectorAll('[data-stop]').forEach(el=>{
+      el.addEventListener('click',(e)=>{ e.stopPropagation(); if(el.classList.contains('impact-link')||el.classList.contains('menu__item')) e.preventDefault(); });
+    });
+  </script>
+</body>
+</html>
